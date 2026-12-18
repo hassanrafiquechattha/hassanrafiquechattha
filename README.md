@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Hassan Rafique Chattha — local-first AI tools and Urdu-first desktop software" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Hassan Rafique Chattha — name formed by contribution squares lighting up, pixel avatar mosaic" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
 <br/>
 
@@ -14,10 +18,15 @@
 <a href="https://github.com/hassanrafiquechattha/freesky"><img src="https://img.shields.io/badge/FreeSky-v0.5.1-238636?style=for-the-badge&logo=github&logoColor=white" alt="FreeSky v0.5.1" /></a>
 <img src="https://img.shields.io/badge/Open_to-Internships-1f6feb?style=for-the-badge" alt="Open to internships" />
 <img src="https://img.shields.io/badge/Punjab-Pakistan-0b3b2e?style=for-the-badge" alt="Punjab, Pakistan" />
+<img src="https://komarev.com/ghpvc/?username=hassanrafiquechattha&style=for-the-badge&color=238636&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
-## 👋 About me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-about-light.svg" />
+  <img alt="👋 About me" src="./assets/section-about-dark.svg" width="100%" />
+</picture>
 
 Software Engineering student building practical desktop software and local-first AI tools.
 
@@ -27,7 +36,11 @@ Software Engineering student building practical desktop software and local-first
 - 🌍 English · Urdu
 - 💼 **Open to software engineering internships** and practical project collaboration
 
-## 🧰 Tech stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-stack-light.svg" />
+  <img alt="🧰 Tech stack" src="./assets/section-stack-dark.svg" width="100%" />
+</picture>
 
 <div align="center">
 
@@ -41,7 +54,11 @@ Software Engineering student building practical desktop software and local-first
 
 </div>
 
-## 🚀 Featured work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-work-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-work-light.svg" />
+  <img alt="🚀 Featured work" src="./assets/section-work-dark.svg" width="100%" />
+</picture>
 
 <table>
   <tr>
@@ -74,7 +91,19 @@ Software Engineering student building practical desktop software and local-first
   </tr>
 </table>
 
-## 🌱 Open-source contributions
+<div align="center">
+
+<a href="https://github.com/hassanrafiquechattha/freesky"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hassanrafiquechattha&repo=freesky&theme=github_dark&hide_border=true" alt="FreeSky repository card" /></a>
+<a href="https://github.com/hassanrafiquechattha/chunkhound"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hassanrafiquechattha&repo=chunkhound&theme=github_dark&hide_border=true" alt="Chunkhound fork repository card" /></a>
+<a href="https://github.com/hassanrafiquechattha/data-juicer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hassanrafiquechattha&repo=data-juicer&theme=github_dark&hide_border=true" alt="Data-Juicer fork repository card" /></a>
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-oss-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-oss-light.svg" />
+  <img alt="🌱 Open-source contributions" src="./assets/section-oss-dark.svg" width="100%" />
+</picture>
 
 Real fixes, maintainer style first — short code, tests included.
 
@@ -83,7 +112,11 @@ Real fixes, maintainer style first — short code, tests included.
 | [Chunkhound](https://github.com/chunkhound/chunkhound) | [PR #680 — strengthen Vue template mapping tests](https://github.com/chunkhound/chunkhound/pull/680) | Open |
 | [Data-Juicer](https://github.com/datajuicer/data-juicer) | [PR #1417 — fix Ray local loading for `suffix_filter`](https://github.com/datajuicer/data-juicer/pull/1417) | Open |
 
-## 📈 GitHub activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-activity-light.svg" />
+  <img alt="📈 GitHub activity" src="./assets/section-activity-dark.svg" width="100%" />
+</picture>
 
 <div align="center">
 
@@ -97,6 +130,20 @@ Real fixes, maintainer style first — short code, tests included.
 </div>
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/hassanrafiquechattha/hassanrafiquechattha/profile-3d-contrib/profile-gitblock.svg" alt="3D contribution calendar" width="100%" />
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassanrafiquechattha/hassanrafiquechattha/pacman-output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hassanrafiquechattha/hassanrafiquechattha/pacman-output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/hassanrafiquechattha/hassanrafiquechattha/pacman-output/pacman-contribution-graph.svg" width="100%" />
+</picture>
+
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark" alt="Random developer quote" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassanrafiquechattha/hassanrafiquechattha/output/github-contribution-grid-snake-dark.svg" />
@@ -119,7 +166,11 @@ Real fixes, maintainer style first — short code, tests included.
 
 </details>
 
-## 📫 Contact
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-contact-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-contact-light.svg" />
+  <img alt="📫 Contact" src="./assets/section-contact-dark.svg" width="100%" />
+</picture>
 
 <div align="center">
 
@@ -127,6 +178,14 @@ Real fixes, maintainer style first — short code, tests included.
 <a href="https://github.com/hassanrafiquechattha"><img src="https://img.shields.io/badge/GitHub-%40hassanrafiquechattha-181717?style=for-the-badge&logo=github&logoColor=white" alt="Hassan on GitHub" /></a>
 
 <br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Animated contribution squares wave" src="./assets/footer-dark.svg" width="100%" />
+</picture>
+
+<br/>
 
 <sub>Building in public from Punjab, Pakistan 🇵🇰 · FreeSky maintainer · Open to internships</sub>
 
