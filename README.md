@@ -9,16 +9,16 @@
 <br/>
 
 <a href="https://github.com/hassanrafiquechattha">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=3FB950&center=true&vCenter=true&width=760&lines=Building+FreeSky+%E2%80%94+a+local-first+desktop+agent;Urdu-first+software+for+real+workflows;Open-source+contributor+%C2%B7+Python+%C2%B7+TypeScript;Open+to+software+engineering+internships" alt="Building FreeSky, Urdu-first software, open-source contributor, open to internships" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=FF3B30&center=true&vCenter=true&width=760&lines=Building+FreeSky+%E2%80%94+a+local-first+desktop+agent;Urdu-first+software+for+real+workflows;Open-source+contributor+%C2%B7+Python+%C2%B7+TypeScript;Open+to+software+engineering+internships" alt="Building FreeSky, Urdu-first software, open-source contributor, open to internships" />
 </a>
 
 <br/>
 
-<a href="mailto:hassanrafiquechattha@gmail.com"><img src="https://img.shields.io/badge/Email-hassanrafiquechattha%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Hassan" /></a>
-<a href="https://github.com/hassanrafiquechattha/freesky"><img src="https://img.shields.io/badge/FreeSky-v0.5.1-238636?style=for-the-badge&logo=github&logoColor=white" alt="FreeSky v0.5.1" /></a>
-<img src="https://img.shields.io/badge/Open_to-Internships-1f6feb?style=for-the-badge" alt="Open to internships" />
-<img src="https://img.shields.io/badge/Punjab-Pakistan-0b3b2e?style=for-the-badge" alt="Punjab, Pakistan" />
-<img src="https://komarev.com/ghpvc/?username=hassanrafiquechattha&style=for-the-badge&color=238636&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="mailto:hassanrafiquechattha@gmail.com"><img src="https://img.shields.io/badge/Email-hassanrafiquechattha%40gmail.com-B3001B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Hassan" /></a>
+<a href="https://github.com/hassanrafiquechattha/freesky"><img src="https://img.shields.io/badge/FreeSky-v0.5.1-D62828?style=for-the-badge&logo=github&logoColor=white" alt="FreeSky v0.5.1" /></a>
+<img src="https://img.shields.io/badge/Open_to-Internships-FF4D2E?style=for-the-badge" alt="Open to internships" />
+<img src="https://img.shields.io/badge/Punjab-Pakistan-8F1D1D?style=for-the-badge" alt="Punjab, Pakistan" />
+<img src="https://komarev.com/ghpvc/?username=hassanrafiquechattha&style=for-the-badge&color=D62828&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
@@ -44,13 +44,13 @@ Software Engineering student building practical desktop software and local-first
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+<img src="https://img.shields.io/badge/Python-B3001B?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-D62828?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Electron-8F1D1D?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
+<img src="https://img.shields.io/badge/Android-FF4D2E?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
 <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Machine learning" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-2B0A0D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
 
@@ -93,9 +93,9 @@ Software Engineering student building practical desktop software and local-first
 
 <div align="center">
 
-<a href="https://github.com/hassanrafiquechattha/freesky"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hassanrafiquechattha&repo=freesky&theme=github_dark&hide_border=true" alt="FreeSky repository card" /></a>
-<a href="https://github.com/hassanrafiquechattha/chunkhound"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hassanrafiquechattha&repo=chunkhound&theme=github_dark&hide_border=true" alt="Chunkhound fork repository card" /></a>
-<a href="https://github.com/hassanrafiquechattha/data-juicer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hassanrafiquechattha&repo=data-juicer&theme=github_dark&hide_border=true" alt="Data-Juicer fork repository card" /></a>
+<a href="https://github.com/hassanrafiquechattha/freesky"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hassanrafiquechattha&repo=freesky&hide_border=true&bg_color=120607&title_color=FF4D2E&text_color=FFF3EC&icon_color=FF7A18&border_color=8F1D1D" alt="FreeSky repository card" /></a>
+<a href="https://github.com/hassanrafiquechattha/chunkhound"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hassanrafiquechattha&repo=chunkhound&hide_border=true&bg_color=120607&title_color=FF4D2E&text_color=FFF3EC&icon_color=FF7A18&border_color=8F1D1D" alt="Chunkhound fork repository card" /></a>
+<a href="https://github.com/hassanrafiquechattha/data-juicer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hassanrafiquechattha&repo=data-juicer&hide_border=true&bg_color=120607&title_color=FF4D2E&text_color=FFF3EC&icon_color=FF7A18&border_color=8F1D1D" alt="Data-Juicer fork repository card" /></a>
 
 </div>
 
@@ -120,12 +120,12 @@ Real fixes, maintainer style first — short code, tests included.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hassanrafiquechattha&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Hassan's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassanrafiquechattha&layout=compact&theme=github_dark&hide_border=true" alt="Hassan's most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hassanrafiquechattha&show_icons=true&hide_border=true&bg_color=120607&title_color=FF4D2E&text_color=FFF3EC&icon_color=FF7A18&border_color=8F1D1D&include_all_commits=true" alt="Hassan's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassanrafiquechattha&layout=compact&hide_border=true&bg_color=120607&title_color=FF4D2E&text_color=FFF3EC&icon_color=FF7A18&border_color=8F1D1D" alt="Hassan's most used languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=hassanrafiquechattha&theme=github-dark-blue&hide_border=true" alt="Hassan's GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com/?user=hassanrafiquechattha&hide_border=true&background=120607&stroke=8F1D1D&ring=FF7A18&fire=FF4D2E&currStreakNum=FFF3EC&sideNums=FFF3EC&currStreakLabel=FF4D2E&sideLabels=FF9E8F&dates=E0ACA0" alt="Hassan's GitHub contribution streak" />
 
 </div>
 
@@ -143,7 +143,7 @@ Real fixes, maintainer style first — short code, tests included.
 
 <br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark" alt="Random developer quote" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random developer quote" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassanrafiquechattha/hassanrafiquechattha/output/github-contribution-grid-snake-dark.svg" />
@@ -174,8 +174,8 @@ Real fixes, maintainer style first — short code, tests included.
 
 <div align="center">
 
-<a href="mailto:hassanrafiquechattha@gmail.com"><img src="https://img.shields.io/badge/Say_hello-hassanrafiquechattha%40gmail.com-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Hassan" /></a>
-<a href="https://github.com/hassanrafiquechattha"><img src="https://img.shields.io/badge/GitHub-%40hassanrafiquechattha-181717?style=for-the-badge&logo=github&logoColor=white" alt="Hassan on GitHub" /></a>
+<a href="mailto:hassanrafiquechattha@gmail.com"><img src="https://img.shields.io/badge/Say_hello-hassanrafiquechattha%40gmail.com-D62828?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Hassan" /></a>
+<a href="https://github.com/hassanrafiquechattha"><img src="https://img.shields.io/badge/GitHub-%40hassanrafiquechattha-2B0A0D?style=for-the-badge&logo=github&logoColor=white" alt="Hassan on GitHub" /></a>
 
 <br/><br/>
 
