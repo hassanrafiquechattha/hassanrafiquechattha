@@ -1,33 +1,133 @@
-# Hassan Rafique Chattha
+<div align="center">
+
+<img src="./assets/hero.svg" alt="Hassan Rafique Chattha — local-first AI tools and Urdu-first desktop software" width="100%" />
+
+<br/>
+
+<a href="https://github.com/hassanrafiquechattha">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=3FB950&center=true&vCenter=true&width=760&lines=Building+FreeSky+%E2%80%94+a+local-first+desktop+agent;Urdu-first+software+for+real+workflows;Open-source+contributor+%C2%B7+Python+%C2%B7+TypeScript;Open+to+software+engineering+internships" alt="Building FreeSky, Urdu-first software, open-source contributor, open to internships" />
+</a>
+
+<br/>
+
+<a href="mailto:hassanrafiquechattha@gmail.com"><img src="https://img.shields.io/badge/Email-hassanrafiquechattha%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Hassan" /></a>
+<a href="https://github.com/hassanrafiquechattha/freesky"><img src="https://img.shields.io/badge/FreeSky-v0.5.1-238636?style=for-the-badge&logo=github&logoColor=white" alt="FreeSky v0.5.1" /></a>
+<img src="https://img.shields.io/badge/Open_to-Internships-1f6feb?style=for-the-badge" alt="Open to internships" />
+<img src="https://img.shields.io/badge/Punjab-Pakistan-0b3b2e?style=for-the-badge" alt="Punjab, Pakistan" />
+
+</div>
+
+## 👋 About me
 
 Software Engineering student building practical desktop software and local-first AI tools.
 
-I study at The Islamia University of Bahawalpur, Rahim Yar Khan Campus (8th semester, CGPA 3.68 up to the 7th semester). My work focuses on software people can actually use: Urdu-first business tools, desktop automation with safety controls, and applied machine learning.
+- 🎓 **BS Software Engineering, 8th semester** — The Islamia University of Bahawalpur, Rahim Yar Khan Campus
+- 📊 **CGPA 3.68** through the 7th semester
+- 🛠️ Focus: desktop automation with safety controls, Urdu-first business tools, applied machine learning
+- 🌍 English · Urdu
+- 💼 **Open to software engineering internships** and practical project collaboration
 
-## Featured work
+## 🧰 Tech stack
 
-### [FreeSky](https://github.com/hassanrafiquechattha/freesky)
-A free, local-first open-source desktop agent built on the MIT-licensed OpenSky project. FreeSky defaults to Ollama/LM Studio so it can run without an account or API key, and adds dry-run planning, secret redaction, safety review, deterministic no-model commands, and Windows setup scripts.
+<div align="center">
 
-### Chakkar — Urdu transport register (private/commercial)
-A desktop register application designed for a goods-transport operator who works in Urdu and types on a physical keyboard. It uses premade fields, number-focused entry, automatic totals, vehicle-wise slip records, Roman Urdu-to-Urdu conversion, and printable parchis. The code and customer builds are private.
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Machine learning" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
-### Indoor Positioning FYP (in progress)
-A final-year research prototype exploring device-free Wi-Fi sensing for presence and doorway-crossing detection. My measured data showed that one RSSI link cannot reliably locate a person anywhere in the next room, so the project scope is being kept honest: presence/door-pass signals, calibration, and clear limits.
+</div>
 
-## Skills
+## 🚀 Featured work
 
-- **Languages/tools:** Python, TypeScript, Kotlin, Git, GitHub
-- **Areas:** desktop applications, Android development, machine learning, automation, UI for non-technical users
-- **Languages:** English, Urdu
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🪂 <a href="https://github.com/hassanrafiquechattha/freesky">FreeSky</a></h3>
+      <p><strong>Free, local-first open-source desktop agent — v0.5.1.</strong></p>
+      <p>Built on the MIT-licensed <a href="https://github.com/Abhishek764/opensky">OpenSky</a> project with upstream attribution preserved. My layer defaults to Ollama/LM Studio (no account or API key required) and adds dry-run planning, secret redaction, safety review, deterministic no-model commands, and Windows setup scripts.</p>
+      <p><code>Python</code> <code>TypeScript</code> <code>Electron</code> <code>Ollama</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 Chakkar — Urdu transport register</h3>
+      <p><strong>Private/commercial desktop app in real daily use.</strong></p>
+      <p>Designed for a goods-transport operator who works in Urdu and types on a physical keyboard: premade fields, number-focused entry, automatic totals, vehicle-wise slip records, Roman Urdu-to-Urdu conversion, and printable parchis. Code and customer builds are private.</p>
+      <p><code>Electron</code> <code>Urdu-first UX</code> <code>Desktop</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📡 Indoor Positioning FYP</h3>
+      <p><strong>Device-free Wi-Fi sensing research prototype.</strong></p>
+      <p>Exploring presence and doorway-crossing detection with fixed access points — the person carries nothing. My measured data showed one RSSI link cannot reliably locate someone anywhere in the next room, so the scope stays honest: presence/door-pass signals, calibration, and clear limits.</p>
+      <p><code>Wi-Fi sensing</code> <code>RSSI</code> <code>Research</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏂 <a href="https://muse.ai/s/sled-surfers-web-game-mxi78xrxpxyxrxdxjxg/WbC4CUJ-OW0VeD5flN9Q9L9xmtWHeYUqxjvbyKUwi6k">Powder Run</a></h3>
+      <p><strong>Playable web sled-racing game — anyone can play from the link.</strong></p>
+      <p>Downhill sled runner with rival racers, winding banked track, boost meter, flips, power-ups, missions, unlockable sleds, and keyboard + mobile touch controls.</p>
+      <p><code>Web game</code> <code>JavaScript</code> <code>Mobile controls</code></p>
+    </td>
+  </tr>
+</table>
 
-## Currently
+## 🌱 Open-source contributions
 
-- Improving FreeSky's local setup, safety model, and Windows release path
-- Building software for real local workflows, especially Urdu-first business use
-- Open to software engineering internships and practical project collaboration
+Real fixes, maintainer style first — short code, tests included.
 
-## Contact
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [Chunkhound](https://github.com/chunkhound/chunkhound) | [PR #680 — strengthen Vue template mapping tests](https://github.com/chunkhound/chunkhound/pull/680) | Open |
+| [Data-Juicer](https://github.com/datajuicer/data-juicer) | [PR #1417 — fix Ray local loading for `suffix_filter`](https://github.com/datajuicer/data-juicer/pull/1417) | Open |
 
-- GitHub: [@hassanrafiquechattha](https://github.com/hassanrafiquechattha)
-- Email: hassanrafiquechattha@gmail.com
+## 📈 GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hassanrafiquechattha&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Hassan's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassanrafiquechattha&layout=compact&theme=github_dark&hide_border=true" alt="Hassan's most used languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=hassanrafiquechattha&theme=github-dark-blue&hide_border=true" alt="Hassan's GitHub contribution streak" />
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hassanrafiquechattha/hassanrafiquechattha/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hassanrafiquechattha/hassanrafiquechattha/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/hassanrafiquechattha/hassanrafiquechattha/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+<details>
+<summary><strong>🔎 More about how I build</strong></summary>
+
+<br/>
+
+- **Real users first:** if a munshi, student, or operator cannot use it easily, it is not finished.
+- **Safety before automation:** preview plans, confirm risky actions, redact secrets.
+- **Honest limits:** measured data over hype — especially in sensing/ML work.
+- **Small, mergeable changes:** read the maintainer's code, match the style, add tests.
+- **Currently:** improving FreeSky's local setup, safety model, and Windows release path; contributing to open source; looking for an internship where I can ship real software.
+
+</details>
+
+## 📫 Contact
+
+<div align="center">
+
+<a href="mailto:hassanrafiquechattha@gmail.com"><img src="https://img.shields.io/badge/Say_hello-hassanrafiquechattha%40gmail.com-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Hassan" /></a>
+<a href="https://github.com/hassanrafiquechattha"><img src="https://img.shields.io/badge/GitHub-%40hassanrafiquechattha-181717?style=for-the-badge&logo=github&logoColor=white" alt="Hassan on GitHub" /></a>
+
+<br/><br/>
+
+<sub>Building in public from Punjab, Pakistan 🇵🇰 · FreeSky maintainer · Open to internships</sub>
+
+</div>

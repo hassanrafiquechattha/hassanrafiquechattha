@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Hassan Rafique Chattha — local-first AI tools and Urdu-first desktop software">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset=".55" stop-color="#102a43"/>
+      <stop offset="1" stop-color="#0b3b2e"/>
+      <animate attributeName="x1" values="0;.25;0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;.75;1" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset=".5" stop-color="#3fb950"/>
+      <stop offset="1" stop-color="#d2a8ff"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#58a6ff" stroke-opacity=".22">
+    <circle cx="1050" cy="40" r="150"><animate attributeName="r" values="140;165;140" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="40" r="95"><animate attributeName="r" values="88;108;88" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="40" r="48"/>
+    <path d="M0 272 C220 218 360 306 590 258 S980 196 1200 248" stroke="#3fb950" stroke-opacity=".35" stroke-width="3">
+      <animate attributeName="d" values="M0 272 C220 218 360 306 590 258 S980 196 1200 248;M0 252 C240 302 390 224 620 272 S980 292 1200 228;M0 272 C220 218 360 306 590 258 S980 196 1200 248" dur="8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <text x="64" y="82" font-size="25" letter-spacing="5" fill="#8b949e">ASSALAMU ALAIKUM, I’M</text>
+    <text x="60" y="152" font-size="66" font-weight="800" fill="#f0f6fc" filter="url(#glow)">Hassan Rafique Chattha</text>
+    <rect x="64" y="176" width="520" height="6" rx="3" fill="url(#accent)">
+      <animate attributeName="width" values="180;520;180" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="64" y="228" font-size="30" font-weight="600" fill="#c9d1d9">Local-first AI tools · Urdu-first desktop software</text>
+    <text x="64" y="270" font-size="22" fill="#8b949e">BS Software Engineering · IUB Rahim Yar Khan Campus · Punjab, Pakistan</text>
+  </g>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="22" fill="#3fb950">
+    <text x="930" y="238">&lt;/&gt;</text>
+    <text x="990" y="268" fill="#58a6ff">{ }</text>
+    <text x="1050" y="238" fill="#d2a8ff">AI</text>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="4s" repeatCount="indefinite"/>
+  </g>
+</svg>
