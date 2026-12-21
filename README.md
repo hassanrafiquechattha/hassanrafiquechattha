@@ -111,6 +111,7 @@ Real fixes, maintainer style first — short code, tests included.
 | --- | --- | --- |
 | [0security](https://github.com/0sec-labs/0security) | [PR #1483 — refuse Bedrock while operator contract flags are set](https://github.com/0sec-labs/0security/pull/1483) | ✅ Merged |
 | [Chunkhound](https://github.com/chunkhound/chunkhound) | [PR #680 — strengthen Vue template mapping tests](https://github.com/chunkhound/chunkhound/pull/680) | ✅ Merged |
+| [Chunkhound](https://github.com/chunkhound/chunkhound) | [PR #706 — strengthen last two Bucket 1 weak assertions](https://github.com/chunkhound/chunkhound/pull/706) | ✅ Merged |
 | [Kev](https://github.com/jaredpalmer/kev) | [PR #314 — link Hugging Face Jobs fine-tune recipe](https://github.com/jaredpalmer/kev/pull/314) | Open |
 | [Data-Juicer](https://github.com/datajuicer/data-juicer) | [PR #1417 — fix Ray local loading for `suffix_filter`](https://github.com/datajuicer/data-juicer/pull/1417) | Open |
 
